@@ -1,0 +1,29 @@
+# Windows OS cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS / Linux cruft (in case of cross-platform contributors)
+.DS_Store
+
+# Registry backups created by the installer at runtime
+*.reg
+wt-context-backup-*.reg
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Test/download artifacts
+test-download.ps1
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
